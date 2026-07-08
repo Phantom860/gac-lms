@@ -1,0 +1,119 @@
+# ===========================================
+# Java / Spring Boot / Maven
+# ===========================================
+# 编译输出
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+.flattened-pom.xml
+
+# Spring Boot
+*.original
+
+# 日志
+logs/
+*.log
+log/
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# ===========================================
+# Node / Vue 3 / Frontend
+# ===========================================
+node_modules/
+dist/
+dist-ssr/
+.nuxt/
+.output/
+.cache/
+.parcel-cache/
+.vite/
+.next/
+coverage/
+
+# npm / yarn / pnpm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# ===========================================
+# IDE - IntelliJ IDEA
+# ===========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===========================================
+# IDE - VSCode
+# ===========================================
+.vscode/
+*.code-workspace
+
+# ===========================================
+# IDE - Trae
+# ===========================================
+.trae/
+
+# ===========================================
+# Windows
+# ===========================================
+Thumbs.db
+ehthumbs.db
+ehthumbs_view.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ===========================================
+# OS
+# ===========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Desktop.ini
+
+# ===========================================
+# 其他
+# ===========================================
+*.pid
+*.seed
+*.pid.lock
+.pnp.*
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# 上传/资源文件
+uploads/
+static/uploads/
+
+# 本地配置
+application-local.yml
+application-local.properties
